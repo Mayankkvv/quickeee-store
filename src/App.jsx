@@ -5,13 +5,14 @@ import Layout from './components/Layout.jsx';
 import EmptyState from './components/EmptyState.jsx';
 import Listing from './pages/Listing.jsx';
 import Bag from './pages/Bag.jsx';
+import Coupons from './pages/Coupons.jsx';
 
 function Placeholder({ title }) {
   return (
     <EmptyState
       icon={ShoppingBag}
       title={`${title} screen coming next`}
-      description="Screens 01 (Listing) and 02 (Bag) are live. Proceed to the next step to build this screen."
+      description="Screens 01 (Listing), 02 (Bag), and 03 (Coupons) are live. Proceed to the next step to build this screen."
       action={
         <Link
           to="/bag"
@@ -32,7 +33,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Listing />} />
             <Route path="/bag" element={<Bag />} />
-            <Route path="/coupons" element={<Placeholder title="Coupons" />} />
+            <Route path="/coupons" element={<Coupons />} />
             <Route path="/checkout" element={<Placeholder title="Checkout" />} />
             <Route path="/success" element={<Placeholder title="Success" />} />
             <Route path="*" element={<Navigate to="/" replace />} />
