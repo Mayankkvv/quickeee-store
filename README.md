@@ -7,7 +7,7 @@
 
 A responsive, zero-backend **5-screen shopping flow** for an urban footwear and everyday-carry storefront, built for the **Quickeee Software Development Intern Engineering Assignment**. Designed to run smoothly from **360px mobile** to **1440px desktop** with Indian currency formatting (`₹1,299`, `₹12,499`), client-side persistence, and strict validation across every step.
 
-**Links:** Live Demo _(add your Vercel URL after deploying)_ · [GitHub Repository](https://github.com/Mayankkvv/quickeee-store) · [Thought Process](./THOUGHT_PROCESS.md)
+**Links:** Live Demo https://quickeee-store-7q4d.vercel.app/ · [GitHub Repository](https://github.com/Mayankkvv/quickeee-store) · [Thought Process](./THOUGHT_PROCESS.md)
 
 ---
 
