@@ -44,18 +44,13 @@ export default function ProductMedia({
           backgroundSize: compact ? '14px 14px' : '24px 24px',
         }}
       />
-      <div className="relative flex items-center justify-between gap-2">
+      <div className="relative flex items-center justify-end gap-2">
         <span className="font-mono text-[10px] sm:text-xs font-bold uppercase tracking-widest bg-paper/15 px-1.5 py-0.5">
           {product?.code || 'TRD'}
         </span>
-        {!compact && (
-          <span className="font-mono text-[10px] uppercase tracking-widest opacity-80">
-            {product?.category}
-          </span>
-        )}
       </div>
 
-      <div className="relative">
+      <div className={`relative ${compact ? '' : 'pr-24'}`}>
         <p
           className={`font-display font-bold uppercase tracking-tight leading-none ${
             compact ? 'text-xs truncate' : 'text-xl sm:text-2xl'

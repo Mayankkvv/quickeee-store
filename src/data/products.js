@@ -52,8 +52,7 @@ export const PRODUCTS = [
     mrp: 6999,
     variantLabel: 'Size',
     variants: ['UK 7', 'UK 8', 'UK 9', 'UK 10', 'UK 11'],
-    image:
-      'https://images.unsplash.com/photo-1600269452121-1fda279a8aa0?auto=format&fit=crop&w=800&q=80',
+    image: '/images/chalk-retro-high.jpg',
     accentBg: '#3f3d38',
     code: 'CRH-04',
   },
@@ -108,7 +107,7 @@ export const PRODUCTS = [
     mrp: 6499,
     variantLabel: 'Size',
     variants: ['UK 7', 'UK 8', 'UK 9', 'UK 10'],
-    image: null, // Optional: paste an Unsplash URL here
+    image: '/images/trail-shoe.jpg', // Optional: paste an Unsplash URL here
     accentBg: '#b84323',
     code: 'TTL-08',
   },
@@ -121,7 +120,7 @@ export const PRODUCTS = [
     mrp: 1799,
     variantLabel: 'Colorway',
     variants: ['Graphite', 'Jet Black', 'Moss'],
-    image: null, // Optional: paste an Unsplash URL here
+    image: '/images/sling-bag.jpg', // Optional: paste an Unsplash URL here
     accentBg: '#27303a',
     code: 'CS-04',
   },
@@ -134,7 +133,7 @@ export const PRODUCTS = [
     mrp: 3499,
     variantLabel: 'Size',
     variants: ['30L Cabin', '45L Weekender'],
-    image: null, // Optional: paste an Unsplash URL here
+    image: '/images/duffel-bag.jpg', // Optional: paste an Unsplash URL here
     accentBg: '#3f4a3c',
     code: 'WD-30',
   },
@@ -147,7 +146,7 @@ export const PRODUCTS = [
     mrp: 799,
     variantLabel: 'Size',
     variants: ['S/M (UK 5–7)', 'L/XL (UK 8–11)'],
-    image: null, // Optional: paste an Unsplash URL here
+    image: '/images/crew-socks.jpg', // Optional: paste an Unsplash URL here
     accentBg: '#1c1b18',
     code: 'RCS-03',
   },
@@ -160,7 +159,7 @@ export const PRODUCTS = [
     mrp: 2499,
     variantLabel: 'Tint',
     variants: ['Smoke Black', 'Tortoise Amber', 'Olive Clear'],
-    image: null, // Optional: paste an Unsplash URL here
+    image: '/images/sunglasses.jpg', // Optional: paste an Unsplash URL here
     accentBg: '#4a3d2f',
     code: 'PAF-12',
   },
