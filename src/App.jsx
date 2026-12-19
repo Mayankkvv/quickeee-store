@@ -6,19 +6,20 @@ import EmptyState from './components/EmptyState.jsx';
 import Listing from './pages/Listing.jsx';
 import Bag from './pages/Bag.jsx';
 import Coupons from './pages/Coupons.jsx';
+import Checkout from './pages/Checkout.jsx';
 
 function Placeholder({ title }) {
   return (
     <EmptyState
       icon={ShoppingBag}
       title={`${title} screen coming next`}
-      description="Screens 01 (Listing), 02 (Bag), and 03 (Coupons) are live. Proceed to the next step to build this screen."
+      description="Screens 01 to 04 are live. Proceed to the final step to build the order confirmation screen."
       action={
         <Link
-          to="/bag"
+          to="/checkout"
           className="inline-flex items-center min-h-[44px] px-5 border-2 border-line bg-ink text-paper font-mono text-xs font-bold uppercase tracking-wider"
         >
-          Back to Bag
+          Back to Checkout
         </Link>
       }
     />
@@ -34,7 +35,7 @@ export default function App() {
             <Route path="/" element={<Listing />} />
             <Route path="/bag" element={<Bag />} />
             <Route path="/coupons" element={<Coupons />} />
-            <Route path="/checkout" element={<Placeholder title="Checkout" />} />
+            <Route path="/checkout" element={<Checkout />} />
             <Route path="/success" element={<Placeholder title="Success" />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
